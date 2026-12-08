@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Wilson Transportes</title>
+<meta name="description" content="Wilson Transportes: carretos, mudanças residenciais e transporte de móveis, eletrodomésticos e mercadorias. Solicite seu orçamento pelo WhatsApp.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MovingCompany","name":"Wilson Transportes","slogan":"Seu transporte com atenção, cuidado e compromisso.","telephone":"+55 13 99127-6506","openingHours":"Mo-Sa 08:00-16:30","paymentAccepted":"PIX, Dinheiro, Cartão de crédito, Cartão de débito"}</script>
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- =====================================================================
+     SPRITE: gradientes e símbolos usados nas ilustrações
+     ===================================================================== -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE0F5"/><stop offset="1" stop-color="#EEF7FD"/></linearGradient>
+    <linearGradient id="g-dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1F34"/><stop offset=".5" stop-color="#1F4C7D"/><stop offset=".82" stop-color="#E28D52"/><stop offset="1" stop-color="#F4B26B"/></linearGradient>
+    <linearGradient id="g-sunset" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14304F"/><stop offset=".55" stop-color="#2864A6"/><stop offset="1" stop-color="#F6A94F"/></linearGradient>
+  </defs>
+  <symbol id="s-truck" viewBox="0 0 330 170">
+    <rect x="2" y="8" width="212" height="112" rx="8" fill="#F3F5F7"/>
+    <rect x="2" y="84" width="212" height="12" fill="#F28C28"/>
+    <rect x="2" y="100" width="6" height="14" fill="#D33B2C"/>
+    <rect x="0" y="120" width="330" height="12" rx="3" fill="#1C2733"/>
+    <path d="M218 36h52l42 42v42h-94z" fill="#2864A6"/>
+    <path d="M230 48h34l26 28h-60z" fill="#CFE3F5"/>
+    <rect x="302" y="88" width="24" height="8" rx="2" fill="#F8D26A"/>
+    <g fill="#10161D"><circle cx="64" cy="138" r="21"/><circle cx="116" cy="138" r="21"/><circle cx="270" cy="138" r="21"/></g>
+    <g fill="#9AA7B5"><circle cx="64" cy="138" r="8"/><circle cx="116" cy="138" r="8"/><circle cx="270" cy="138" r="8"/></g>
+  </symbol>
+  <symbol id="s-van" viewBox="0 0 300 150">
+    <rect x="4" y="14" width="190" height="94" rx="8" fill="#F3F5F7"/>
+    <path d="M194 30h44c8 0 14 4 20 12l24 32c4 5 6 10 6 16v18h-94z" fill="#F3F5F7"/>
+    <path d="M206 42h30c5 0 8 2 11 6l16 22h-57z" fill="#CFE3F5"/>
+    <rect x="4" y="78" width="284" height="10" fill="#F28C28"/>
+    <rect x="2" y="108" width="296" height="12" rx="3" fill="#1C2733"/>
+    <rect x="2" y="86" width="6" height="14" fill="#D33B2C"/>
+    <rect x="284" y="92" width="12" height="8" rx="2" fill="#F8D26A"/>
+    <g fill="#10161D"><circle cx="64" cy="124" r="21"/><circle cx="238" cy="124" r="21"/></g>
+    <g fill="#9AA7B5"><circle cx="64" cy="124" r="8"/><circle cx="238" cy="124" r="8"/></g>
+  </symbol>
+  <symbol id="s-wardrobe" viewBox="0 0 90 130">
+    <rect x="2" y="4" width="86" height="120" rx="4" fill="#B98456"/>
+    <rect x="8" y="10" width="34" height="108" rx="2" fill="#C99565"/><rect x="48" y="10" width="34" height="108" rx="2" fill="#C99565"/>
+    <circle cx="38" cy="66" r="2.5" fill="#6B4A2B"/><circle cx="52" cy="66" r="2.5" fill="#6B4A2B"/>
+    <rect x="8" y="124" width="10" height="5" fill="#6B4A2B"/><rect x="72" y="124" width="10" height="5" fill="#6B4A2B"/>
+  </symbol>
+  <symbol id="s-fridge" viewBox="0 0 60 130">
+    <rect x="3" y="2" width="54" height="122" rx="6" fill="#E9EEF3" stroke="#C3CCD6" stroke-width="2"/>
+    <rect x="3" y="45" width="54" height="3" fill="#C3CCD6"/>
+    <rect x="11" y="20" width="3" height="18" rx="1.5" fill="#8A97A6"/><rect x="11" y="56" width="3" height="32" rx="1.5" fill="#8A97A6"/>
+    <rect x="9" y="124" width="8" height="5" fill="#8A97A6"/><rect x="43" y="124" width="8" height="5" fill="#8A97A6"/>
+  </symbol>
+  <symbol id="s-washer" viewBox="0 0 64 70">
+    <rect x="2" y="2" width="60" height="64" rx="6" fill="#F2F5F8" stroke="#C3CCD6" stroke-width="2"/>
+    <rect x="3" y="3" width="58" height="14" rx="5" fill="#DDE4EB"/>
+    <circle cx="14" cy="10" r="3" fill="#8A97A6"/><rect x="40" y="7" width="14" height="6" rx="2" fill="#2864A6"/>
+    <circle cx="32" cy="41" r="19" fill="#8A97A6"/><circle cx="32" cy="41" r="14" fill="#BFD9EE"/>
+    <path d="M24 36a10 10 0 0 1 10-5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="s-stove" viewBox="0 0 64 80">
+    <rect x="2" y="2" width="60" height="74" rx="5" fill="#DCE2E9" stroke="#C3CCD6" stroke-width="2"/>
+    <rect x="3" y="3" width="58" height="16" rx="4" fill="#3A4552"/>
+    <circle cx="18" cy="11" r="5" fill="#5B6673"/><circle cx="46" cy="11" r="5" fill="#5B6673"/>
+    <g fill="#8A97A6"><circle cx="14" cy="26" r="2.5"/><circle cx="26" cy="26" r="2.5"/><circle cx="38" cy="26" r="2.5"/><circle cx="50" cy="26" r="2.5"/></g>
+    <rect x="12" y="33" width="40" height="3" rx="1.5" fill="#8A97A6"/>
+    <rect x="10" y="40" width="44" height="28" rx="3" fill="#2A3441"/>
+  </symbol>
+  <symbol id="s-sofa" viewBox="0 0 160 80">
+    <rect x="14" y="6" width="132" height="44" rx="14" fill="#4F7391"/>
+    <rect x="14" y="38" width="132" height="26" rx="8" fill="#6C8FAE"/>
+    <rect x="2" y="26" width="26" height="42" rx="12" fill="#4F7391"/><rect x="132" y="26" width="26" height="42" rx="12" fill="#4F7391"/>
+    <path d="M80 40v22" stroke="#4F7391" stroke-width="2"/>
+    <rect x="14" y="66" width="8" height="12" fill="#2B2F36"/><rect x="138" y="66" width="8" height="12" fill="#2B2F36"/>
+  </symbol>
+  <symbol id="s-box" viewBox="0 0 50 40">
+    <rect x="1" y="3" width="48" height="36" rx="2" fill="#C99E67"/>
+    <rect x="1" y="3" width="48" height="7" fill="#D8B27C"/>
+    <rect x="21" y="3" width="8" height="36" fill="#E6CDA0"/>
+    <rect x="32" y="22" width="12" height="8" fill="#F6F1E7"/>
+  </symbol>
+  <symbol id="s-person" viewBox="0 0 40 100">
+    <rect x="12" y="52" width="7" height="38" rx="3" fill="#1E3A5A"/><rect x="21" y="52" width="7" height="38" rx="3" fill="#1E3A5A"/>
+    <rect x="10" y="88" width="10" height="7" rx="2" fill="#10161D"/><rect x="21" y="88" width="10" height="7" rx="2" fill="#10161D"/>
+    <rect x="9" y="20" width="22" height="36" rx="6" fill="#F28C28"/>
+    <rect x="9" y="34" width="22" height="4" fill="#FFF3D6"/>
+    <rect x="1" y="22" width="9" height="28" rx="4.5" fill="#F28C28"/><rect x="30" y="22" width="9" height="28" rx="4.5" fill="#F28C28"/>
+    <circle cx="20" cy="11" r="8" fill="currentColor"/>
+    <path d="M11.5 9a8.5 8 0 0 1 17 0z" fill="#142B45"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<noscript><div class="ns">Para solicitar um orçamento, fale com a Wilson Transportes pelo WhatsApp: <a href="https://wa.me/5513991276506">(13) 99127-6506</a>.</div></noscript>
+
+<!-- =========================== HEADER =========================== -->
+<header class="site-header" id="topo" data-scrolled="false">
+  <div class="wrap header-row">
+    <a class="brand" href="#inicio" aria-label="Wilson Transportes, ir para o início" data-logo></a>
+    <nav class="nav-desktop" aria-label="Principal"><ul id="nav-desktop"></ul></nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href="#orcamento">Solicitar orçamento</a>
+      <a class="icon-btn wa" href="https://wa.me/5513991276506" target="_blank" rel="noopener" aria-label="Falar com a Wilson Transportes pelo WhatsApp"><i data-icon="whatsapp"></i></a>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu"><i data-icon="menu"></i></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="wrap">
+      <ul id="nav-mobile"></ul>
+      <a class="btn btn-primary btn-block" href="#orcamento">Solicitar orçamento</a>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ============================ HERO ============================ -->
+<section class="hero on-navy" id="inicio" aria-labelledby="hero-title">
+  <div class="hero-art" aria-hidden="true" data-scene="hero"></div>
+  <div class="hero-content">
+    <div class="wrap">
+      <div class="hero-inner">
+        <p class="hero-kicker">Carretos e transportes</p>
+        <h1 id="hero-title">Wilson Transportes</h1>
+        <p class="slogan">Seu transporte com atenção, cuidado e compromisso.</p>
+        <p class="lead">Precisa transportar móveis, eletrodomésticos ou realizar uma mudança? Conte com a Wilson Transportes para organizar sua solicitação de maneira simples e rápida.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="#orcamento">Solicitar orçamento <i data-icon="arrow"></i></a>
+          <a class="btn btn-ghost btn-lg" href="#servicos">Conhecer nossos serviços</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="strip-wrap">
+  <div class="wrap">
+    <ul class="strip">
+      <li><span class="badge"><i data-icon="calendar"></i></span><div><b>Atendimento de segunda a sábado</b><small>Das 8h às 16h30</small></div></li>
+      <li><span class="badge"><i data-icon="whatsapp"></i></span><div><b>Orçamento pelo WhatsApp</b><small>Solicitação organizada em minutos</small></div></li>
+      <li><span class="badge"><i data-icon="truck"></i></span><div><b>Diversas modalidades de transporte</b><small>Mudanças, móveis, eletrodomésticos e mais</small></div></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ========================== SERVIÇOS ========================== -->
+<section class="section" id="servicos" aria-labelledby="serv-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Nossos serviços</p>
+      <h2 id="serv-title">Escolha o tipo de transporte que você precisa</h2>
+      <p>Toque em um serviço para iniciar a solicitação com a categoria já selecionada.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+    <p class="note-line">Precisa transportar outro tipo de objeto ou material? Escolha <a href="#orcamento" data-service="outros">Outros</a> no formulário e descreva o que precisa.</p>
+  </div>
+</section>
+
+<!-- ======================= COMO FUNCIONA ======================== -->
+<section class="section alt" id="como-funciona" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Como funciona</p>
+      <h2 id="how-title">Do pedido à confirmação, em quatro etapas</h2>
+    </div>
+    <ol class="how" id="how"></ol>
+  </div>
+</section>
+
+<!-- ========================= ORÇAMENTO ========================== -->
+<section class="section" id="orcamento" aria-labelledby="q-title">
+  <div class="wrap q-grid">
+    <aside class="q-aside">
+      <p class="eyebrow">Orçamento pelo WhatsApp</p>
+      <h2 id="q-title">Solicitar orçamento</h2>
+      <p class="lead-sm">Responda em cinco etapas curtas. No final, abrimos o WhatsApp da Wilson Transportes com tudo organizado.</p>
+      <ol class="stepper" id="stepper" aria-label="Etapas da solicitação"></ol>
+      <ul class="assure">
+        <li><i data-icon="check"></i><span>Nenhum valor é calculado pelo site.</span></li>
+        <li><i data-icon="check"></i><span>Não há cobrança nem pagamento online.</span></li>
+        <li><i data-icon="check"></i><span>O responsável avalia, informa as condições e confirma a disponibilidade.</span></li>
+      </ul>
+    </aside>
+
+    <div class="q-card" id="q-card">
+      <form id="quote-form" novalidate aria-labelledby="q-title">
+        <p class="progress-text" id="progress-text" aria-live="polite"></p>
+        <div class="progress-bar" aria-hidden="true"><i id="progress-fill"></i></div>
+
+        <!-- Etapa 1 -->
+        <section class="panel" data-step="0" aria-labelledby="p0-title">
+          <h3 class="panel-title" id="p0-title" tabindex="-1">Seus dados</h3>
+          <p class="req-note">Campos marcados com <span class="req" aria-hidden="true">*</span><span class="sr-only">asterisco</span> são obrigatórios.</p>
+          <div id="fields-1"></div>
+        </section>
+
+        <!-- Etapa 2 -->
+        <section class="panel" data-step="1" aria-labelledby="p1-title">
+          <h3 class="panel-title" id="p1-title" tabindex="-1">Tipo de serviço</h3>
+          <fieldset class="field" style="border:0;padding:0;margin:0;min-width:0">
+            <legend class="legend">Qual serviço você precisa? <span class="req" aria-hidden="true">*</span></legend>
+            <div class="opts" id="svc-opts" role="radiogroup" aria-describedby="svc-e"></div>
+            <p class="err" id="svc-e" hidden></p>
+          </fieldset>
+        </section>
+
+        <!-- Etapa 3 -->
+        <section class="panel" data-step="2" aria-labelledby="p2-title">
+          <h3 class="panel-title" id="p2-title" tabindex="-1">Endereços</h3>
+          <p class="panel-sub">Informe onde retirar e onde entregar. CEP e ponto de referência são opcionais.</p>
+          <div class="addr-pair" id="addr-pair"></div>
+        </section>
+
+        <!-- Etapa 4 -->
+        <section class="panel" data-step="3" aria-labelledby="p3-title">
+          <h3 class="panel-title" id="p3-title" tabindex="-1">Detalhes do transporte</h3>
+          <div class="guide" id="guide-move" hidden>
+            <p><strong>Dica para mudanças residenciais:</strong> relacione os itens por ambiente (quarto, sala, cozinha e demais cômodos). Isso ajuda a equipe a avaliar sua solicitação com mais precisão.</p>
+            <div class="chips" role="group" aria-label="Adicionar ambiente à lista">
+              <button class="chip" type="button" data-room="Quarto">+ Quarto</button>
+              <button class="chip" type="button" data-room="Sala">+ Sala</button>
+              <button class="chip" type="button" data-room="Cozinha">+ Cozinha</button>
+              <button class="chip" type="button" data-room="Demais cômodos">+ Demais cômodos</button>
+            </div>
+          </div>
+          <div id="fields-4"></div>
+        </section>
+
+        <!-- Etapa 5 -->
+        <section class="panel" data-step="4" aria-labelledby="p4-title">
+          <h3 class="panel-title" id="p4-title" tabindex="-1">Data pretendida</h3>
+          <div class="field">
+            <span class="legend" id="sug-label">Sugestões de data (segunda a sábado)</span>
+            <div class="chips" id="date-chips" role="group" aria-labelledby="sug-label"></div>
+          </div>
+          <div id="fields-5"></div>
+          <div class="notice"><i data-icon="info"></i><p><strong>A solicitação de orçamento não representa confirmação de agendamento.</strong> Nossa equipe verificará a disponibilidade e retornará pelo WhatsApp.</p></div>
+          <details class="preview" id="preview">
+            <summary>Ver a mensagem que será enviada</summary>
+            <pre id="preview-text"></pre>
+          </details>
+        </section>
+
+        <div class="form-actions">
+          <button class="btn btn-outline btn-back" id="btn-back" type="button" hidden>Voltar</button>
+          <button class="btn btn-primary btn-lg btn-next" id="btn-next" type="submit">Continuar</button>
+        </div>
+      </form>
+
+      <div class="q-success" id="q-success" hidden aria-live="polite">
+        <div class="success-head">
+          <span class="badge"><i data-icon="check"></i></span>
+          <div>
+            <h3 id="success-title" tabindex="-1">Mensagem pronta no WhatsApp</h3>
+            <p>Abrimos o WhatsApp da Wilson Transportes com a sua solicitação preenchida. Falta só tocar em enviar. Seu pedido ainda <strong>não está confirmado</strong>: o responsável vai avaliar, verificar a disponibilidade e retornar pelo WhatsApp.</p>
+          </div>
+        </div>
+        <div class="success-actions">
+          <a class="btn btn-wa btn-lg" id="wa-again" href="https://wa.me/5513991276506" target="_blank" rel="noopener"><i data-icon="whatsapp"></i> Abrir WhatsApp novamente</a>
+          <button class="btn btn-outline btn-lg" id="btn-copy" type="button"><i data-icon="copy"></i> Copiar mensagem</button>
+        </div>
+        <p class="copy-status" id="copy-status" role="status"></p>
+        <div class="field">
+          <label for="msg-box">Mensagem preparada</label>
+          <textarea id="msg-box" readonly></textarea>
+          <p class="hint">Se o WhatsApp não abriu, use o botão acima ou copie este texto e envie para (13) 99127-6506.</p>
+        </div>
+        <div class="success-actions">
+          <button class="btn btn-outline" id="btn-edit" type="button">Editar solicitação</button>
+          <button class="btn btn-outline" id="btn-new" type="button">Nova solicitação</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SOBRE =========================== -->
+<section class="section alt" id="sobre" aria-labelledby="about-title">
+  <div class="wrap about">
+    <div class="about-art" aria-hidden="true" data-scene="about"></div>
+    <div class="about-text">
+      <p class="eyebrow">Sobre nós</p>
+      <h2 id="about-title">Conheça a Wilson Transportes</h2>
+      <p>A Wilson Transportes atua no segmento de carretos e transportes, atendendo solicitações de mudanças residenciais, transporte de móveis, eletrodomésticos, mercadorias e materiais diversos.</p>
+      <p>Nosso objetivo é facilitar a organização do transporte, oferecendo um atendimento próximo, claro e eficiente desde a primeira solicitação até a avaliação do serviço.</p>
+      <ul class="pillars" id="pillars"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FAQ ============================ -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq">
+    <div class="faq-side">
+      <p class="eyebrow">Dúvidas</p>
+      <h2 id="faq-title">Perguntas frequentes</h2>
+      <p>Não encontrou o que procurava? Envie sua pergunta pelo WhatsApp.</p>
+      <a class="btn btn-wa" href="https://wa.me/5513991276506" target="_blank" rel="noopener"><i data-icon="whatsapp"></i> Falar pelo WhatsApp</a>
+    </div>
+    <div class="acc" id="acc"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- =========================== FOOTER =========================== -->
+<footer class="site-footer on-navy">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Wilson Transportes, ir para o início" data-logo></a>
+        <p class="foot-slogan">Seu transporte com atenção, cuidado e compromisso.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <h3>Navegação</h3>
+        <ul class="links" id="nav-footer"></ul>
+      </nav>
+      <div>
+        <h3>Contato</h3>
+        <a class="foot-wa" href="https://wa.me/5513991276506" target="_blank" rel="noopener"><i data-icon="whatsapp"></i> WhatsApp: (13) 99127-6506</a>
+        <p class="foot-small">Horário: segunda a sábado, das 8h às 16h30.</p>
+        <p class="foot-small">Feriados: sujeito à disponibilidade e confirmação prévia.</p>
+      </div>
+      <div>
+        <h3>Formas de pagamento</h3>
+        <p>PIX, dinheiro, crédito e débito.</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Wilson Transportes. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5513991276506" target="_blank" rel="noopener" aria-label="Falar com a Wilson Transportes pelo WhatsApp"><i data-icon="whatsapp"></i><span class="lbl">WhatsApp</span></a>
+
+<script src="js/main.js"></script>
+</body></html>
